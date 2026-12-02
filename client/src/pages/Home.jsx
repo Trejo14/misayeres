@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import heroImg from '../assets/hero-misayeres.jpg';
+import heroImg from '../assets/misayeressalon.jpg';
 import EventosDestacados from '../components/EventosDestacados';
 import { Guirnalda, Sarape, CampoIconos } from '../components/HeroDecor';
 
@@ -68,7 +68,7 @@ export default function Home() {
             <EventosDestacados />
           </div>
           <figure className="home-hero-frame">
-            <img src={heroImg} alt="Interior del restaurante Mis Ayeres" />
+            <img src={heroImg} alt="Salon del restaurante Mis Ayeres" />
           </figure>
         </div>
         <Sarape className="home-hero-sarape" />
