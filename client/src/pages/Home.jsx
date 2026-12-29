@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import heroImg from '../assets/misayeressalon.jpg';
 import EventosDestacados from '../components/EventosDestacados';
+import CuentaRegresiva from '../components/CuentaRegresiva';
 import { Guirnalda, Sarape, CampoIconos } from '../components/HeroDecor';
 
 function IconEntradas() {
@@ -67,9 +68,12 @@ export default function Home() {
             </div>
             <EventosDestacados />
           </div>
-          <figure className="home-hero-frame">
-            <img src={heroImg} alt="Salon del restaurante Mis Ayeres" />
-          </figure>
+          <div className="home-hero-media">
+            <CuentaRegresiva />
+            <figure className="home-hero-frame">
+              <img src={heroImg} alt="Salon del restaurante Mis Ayeres" />
+            </figure>
+          </div>
         </div>
         <Sarape className="home-hero-sarape" />
       </section>

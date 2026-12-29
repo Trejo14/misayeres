@@ -5,6 +5,28 @@ import Media from '../components/Media';
 
 import { CATEGORIAS } from '../utils/categorias';
 
+// Menu bloqueado temporalmente: por el momento solo se ofrece el menu navideño.
+// Cambiar a false para volver a mostrar el menu completo.
+const MENU_BLOQUEADO = true;
+
+function MenuNavideno() {
+  return (
+    <section style={{ padding: '100px 0', background: 'var(--bg-alt)', minHeight: '60vh' }}>
+      <div className="container" style={{ maxWidth: '640px', textAlign: 'center' }}>
+        <h2 className="section-title">Menu Navideño</h2>
+        <div className="divider" />
+        <p className="section-subtitle" style={{ marginBottom: '24px' }}>
+          Por el momento solo contamos con nuestro menu navideño.
+        </p>
+        <p style={{ color: 'var(--text-light)', lineHeight: 1.8 }}>
+          Nuestro menu regular volvera pronto. Para conocer los platillos de temporada,
+          visitenos o contactenos.
+        </p>
+      </div>
+    </section>
+  );
+}
+
 const paleta = (bg1, bg2, headerBg, accent, cardBorder, tagBg, tagText, title) => ({
   bg: `linear-gradient(135deg, ${bg1}, ${bg2})`,
   headerBg,
@@ -42,6 +64,10 @@ const SECCIONES = {
 };
 
 export default function Menu() {
+  return MENU_BLOQUEADO ? <MenuNavideno /> : <MenuCompleto />;
+}
+
+function MenuCompleto() {
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(true);
 

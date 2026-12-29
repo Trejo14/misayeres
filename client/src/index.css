@@ -214,6 +214,62 @@ img { max-width: 100%; }
   text-align: left;
 }
 
+/* Columna de la foto con la cuenta regresiva de fin de año encima */
+.home-hero-media {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.home-hero-media .home-hero-frame { align-self: stretch; }
+
+.cuenta-regresiva {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 8px 18px;
+  border: 1px solid rgba(201,164,92,0.6);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.04);
+  color: var(--white);
+  font-size: 12px;
+}
+
+.cuenta-regresiva-titulo {
+  font-family: 'Playfair Display SC', serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: var(--gold);
+}
+
+.cuenta-regresiva-valores {
+  display: flex;
+  gap: 12px;
+}
+
+.cuenta-regresiva-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.cuenta-regresiva-item strong {
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.cuenta-regresiva-item small {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: rgba(255,255,255,0.65);
+}
+
 /* Marco: borde fino desplazado detras de la foto */
 .home-hero-frame {
   position: relative;
