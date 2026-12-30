@@ -299,6 +299,127 @@ img { max-width: 100%; }
   box-shadow: 0 24px 60px rgba(0,0,0,0.5);
 }
 
+/* Video de Año Nuevo en el marco del hero */
+.home-hero-frame video {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2000 / 1493;
+  object-fit: cover;
+  background: #140b2e;
+  border: 6px solid var(--gold);
+  border-radius: 4px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+}
+
+.anio-nuevo-sonido {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 2;
+  padding: 8px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: rgba(20,11,46,0.85);
+  color: var(--white);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.anio-nuevo-aviso {
+  margin-top: 4px;
+  padding: 8px 18px;
+  border: 1px solid rgba(201,164,92,0.6);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  color: var(--gold);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Cuenta regresiva grande dentro del marco del hero */
+.anio-nuevo-cuenta {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2000 / 1493;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2.5vw, 26px);
+  padding: 24px;
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(255,255,255,0.5) 0 1px, transparent 2px),
+    radial-gradient(circle at 70% 15%, rgba(255,255,255,0.4) 0 1px, transparent 2px),
+    radial-gradient(circle at 85% 60%, rgba(255,255,255,0.4) 0 1px, transparent 2px),
+    radial-gradient(circle at 35% 80%, rgba(255,255,255,0.35) 0 1px, transparent 2px),
+    radial-gradient(ellipse at 50% 40%, #3a1760 0%, #1c0d3a 55%, #120a2a 100%);
+  background-size: 140px 140px, 190px 190px, 160px 160px, 210px 210px, 100% 100%;
+  border: 6px solid var(--gold);
+  border-radius: 4px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+}
+
+.anio-nuevo-cuenta-titulo {
+  font-family: 'Playfair Display SC', serif;
+  font-size: clamp(1.3rem, 2.6vw, 2.2rem);
+  color: var(--gold);
+  letter-spacing: 0.5px;
+}
+
+.anio-nuevo-cuenta-valores {
+  display: flex;
+  gap: clamp(6px, 1.6vw, 18px);
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+
+.anio-nuevo-cuenta-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: clamp(54px, 9vw, 110px);
+  padding: clamp(8px, 1.4vw, 16px) clamp(6px, 1vw, 12px);
+  border: 1px solid rgba(201,164,92,0.55);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.06);
+}
+
+.anio-nuevo-cuenta-item strong {
+  font-size: clamp(1.6rem, 5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 18px rgba(255,206,84,0.45);
+}
+
+.anio-nuevo-cuenta-item small {
+  margin-top: 6px;
+  font-size: clamp(10px, 1.1vw, 13px);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.7);
+}
+
+.anio-nuevo-cuenta-ultimo {
+  font-size: clamp(5rem, 14vw, 10rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 30px rgba(255,140,60,0.6);
+}
+
+.anio-nuevo-cuenta-sub {
+  font-size: clamp(0.85rem, 1.4vw, 1.05rem);
+  color: rgba(255,255,255,0.8);
+}
+
+
+
 .home-hero h1 {
   font-family: 'Playfair Display SC', serif;
   font-size: clamp(2.5rem, 4.4vw, 4.2rem);
