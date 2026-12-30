@@ -158,7 +158,12 @@ export default function VideoAnioNuevo({ children }) {
   return (
     <>
       <figure className="home-hero-frame">
-        {e.fase === 'foto' && (mostrarCuenta() ? <Cuenta faltan={e.faltan} /> : children)}
+        {e.fase === 'foto' && (
+          <>
+            {children}
+            {mostrarCuenta() && <Cuenta faltan={e.faltan} />}
+          </>
+        )}
         {cerca && (
           <>
             <video
